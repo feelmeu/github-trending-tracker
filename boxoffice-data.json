@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-08 15:21:30",
+  "lastUpdated": "2026-12-09 14:17:50",
   "timezone": "Asia/Shanghai (UTC+8)",
   "source": "Box Office Mojo (Calendar Grosses)",
   "movies": [
@@ -12,7 +12,7 @@
         "冒险",
         "奇幻"
       ],
-      "gross": "$964.1M",
+      "gross": "$964.5M",
       "rating": "7.8"
     },
     {
@@ -79,7 +79,7 @@
       "name_en": "The Hunger Games: Sunrise on the Reaping",
       "name_cn": "The Hunger Games: Sunrise on the Reaping",
       "genre": [],
-      "gross": "$268.2M",
+      "gross": "$270.1M",
       "rating": ""
     },
     {
