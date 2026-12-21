@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20 08:19:18",
+  "lastUpdated": "2026-12-21 08:51:38",
   "timezone": "Asia/Shanghai (UTC+8)",
   "source": "Box Office Mojo (Calendar Grosses)",
   "movies": [
@@ -65,6 +65,14 @@
     },
     {
       "rank": 6,
+      "name_en": "Avengers: Doomsday",
+      "name_cn": "Avengers: Doomsday",
+      "genre": [],
+      "gross": "$365.0M",
+      "rating": ""
+    },
+    {
+      "rank": 7,
       "name_en": "Project Hail Mary",
       "name_cn": "挽救计划",
       "genre": [
@@ -75,15 +83,15 @@
       "rating": "8.6"
     },
     {
-      "rank": 7,
+      "rank": 8,
       "name_en": "The Hunger Games: Sunrise on the Reaping",
       "name_cn": "The Hunger Games: Sunrise on the Reaping",
       "genre": [],
-      "gross": "$297.7M",
+      "gross": "$301.9M",
       "rating": ""
     },
     {
-      "rank": 8,
+      "rank": 9,
       "name_en": "Obsession",
       "name_cn": "痴迷",
       "genre": [
@@ -93,7 +101,7 @@
       "rating": ""
     },
     {
-      "rank": 9,
+      "rank": 10,
       "name_en": "The Devil Wears Prada 2",
       "name_cn": "穿普拉达的女王2",
       "genre": [
@@ -101,17 +109,6 @@
         "剧情"
       ],
       "gross": "$220.6M",
-      "rating": "6.6"
-    },
-    {
-      "rank": 10,
-      "name_en": "Backrooms",
-      "name_cn": "后室",
-      "genre": [
-        "科幻",
-        "恐怖"
-      ],
-      "gross": "$197.5M",
       "rating": "6.6"
     }
   ]
