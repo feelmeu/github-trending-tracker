@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-23 09:54:04",
+  "lastUpdated": "2026-12-24 10:06:59",
   "timezone": "Asia/Shanghai (UTC+8)",
   "source": "Box Office Mojo (Calendar Grosses)",
   "movies": [
@@ -41,6 +41,14 @@
     },
     {
       "rank": 4,
+      "name_en": "Avengers: Doomsday",
+      "name_cn": "Avengers: Doomsday",
+      "genre": [],
+      "gross": "$456.1M",
+      "rating": ""
+    },
+    {
+      "rank": 5,
       "name_en": "The Super Mario Galaxy Movie",
       "name_cn": "超级马力欧：银河大电影",
       "genre": [
@@ -50,14 +58,6 @@
       ],
       "gross": "$429.8M",
       "rating": "7.0"
-    },
-    {
-      "rank": 5,
-      "name_en": "Avengers: Doomsday",
-      "name_cn": "Avengers: Doomsday",
-      "genre": [],
-      "gross": "$412.5M",
-      "rating": ""
     },
     {
       "rank": 6,
@@ -87,7 +87,7 @@
       "name_en": "The Hunger Games: Sunrise on the Reaping",
       "name_cn": "The Hunger Games: Sunrise on the Reaping",
       "genre": [],
-      "gross": "$303.8M",
+      "gross": "$305.7M",
       "rating": ""
     },
     {
