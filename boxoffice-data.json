@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-27 09:07:19",
+  "lastUpdated": "2026-12-28 09:52:06",
   "timezone": "Asia/Shanghai (UTC+8)",
   "source": "Box Office Mojo (Calendar Grosses)",
   "movies": [
@@ -17,6 +17,14 @@
     },
     {
       "rank": 2,
+      "name_en": "Avengers: Doomsday",
+      "name_cn": "Avengers: Doomsday",
+      "genre": [],
+      "gross": "$637.3M",
+      "rating": ""
+    },
+    {
+      "rank": 3,
       "name_en": "The Odyssey",
       "name_cn": "奥德赛",
       "genre": [
@@ -26,14 +34,6 @@
       ],
       "gross": "$629.8M",
       "rating": "7.9"
-    },
-    {
-      "rank": 3,
-      "name_en": "Avengers: Doomsday",
-      "name_cn": "Avengers: Doomsday",
-      "genre": [],
-      "gross": "$495.0M",
-      "rating": ""
     },
     {
       "rank": 4,
@@ -87,7 +87,7 @@
       "name_en": "The Hunger Games: Sunrise on the Reaping",
       "name_cn": "The Hunger Games: Sunrise on the Reaping",
       "genre": [],
-      "gross": "$307.4M",
+      "gross": "$312.7M",
       "rating": ""
     },
     {
